@@ -51,7 +51,7 @@ In first of all, if you want to add a new feature to the program, you should add
 Go to the line 425 and then add an enter and then write your new feature as in the following syntax :
 
  
-```
+```py
 executioncode- Explaining what your feature does.\n
 ```
  
@@ -63,7 +63,7 @@ Don't forget to replace `executioncode` with the execution code of your function
 for an example :
 
  
-```
+```py
 \n
 x2- Clean MyProgram Temporary Directory\n
 \n
@@ -81,7 +81,7 @@ Once you are done with all that, You will right now have to define the new funct
 Go to the line 435 then go before the `,0` and add the following code :
 
  
-```
+```py
  ,"executioncode"
 ```
  
@@ -91,7 +91,7 @@ You should only do that example above only when the `executioncode` of your new 
 If you want to make your new function an integer, add the following code before the ,0 :
 
  
-```
+```py
  ,executioncode  
 ```
  
@@ -103,7 +103,7 @@ While of course replacing the `executioncode` with the new execution code of you
 If you don't understand anything, Please take a quick look at this example, I hope it helps you to understand everything clearly.
 
  
-```
+```py
  ,12
 ```
  
@@ -113,7 +113,7 @@ Only do the above example when trying to do an execution code that is an integer
 If you want it to be a string (e.g. a text with a number, a text only), take a quick look at this example.
 
  
-```
+```py
 ,"x2"
 ```
  
@@ -129,7 +129,7 @@ When you are done with defining the execution code of your program in the combob
 In first of all, Please go to the last line after the definition code of the program.
 
  
-```
+```py
 def exec_confirm():
 ```
 
@@ -137,7 +137,7 @@ def exec_confirm():
 Then write the event code in the following syntax :
 
  
-```
+```py
     if choice == "[executioncode]":
         WINTCMD.term('[functioncode]')
 ```
@@ -152,7 +152,7 @@ and `[functioncode]` with the code of your function (as clearly clarified above)
 If you want to make a dialog box with no questions to the user to notify them that the process is done, please add the following code after your code (Simply press enter and add that code) :
 
  
-```
+```py
         messagebox.showinfo("Message Title","Message Content")
 ```
  
@@ -164,7 +164,7 @@ While replacing Message Title with the title of the message box (e.g. Clean MyPr
 If you don't understand anything, Please take a quick look at this example :
 
  
-```
+```py
     if choice == "x2":
         WINTCMD.term('erase /s /f /q "D:\\MyProgram\\Temp"')
         messagebox.showinfo("Clean MyProg Temporary Directory","Done Cleaning my program temporary directory")
@@ -226,14 +226,14 @@ Replace the old path of the executable with the new path of the executable.
 
 If you don't understand, Please take a quick look at this example :
  
-```
+```py
      WINTCMD.term('D:\\RAMMap\\RAMMap.exe -Ew')
 ```
 
 This is the current code of the executable of the **RAMMap** by **Sysinternals** as passed by the **Temp_Cleaner GUI** tool, all what you have to do is just replacing the path of the executable with path of where the **RAMMap** tool by **Sysinternals** is stored in.
 
 The final fix code will be :
-```
+```py
      WINTCMD.term('C:\\Software\\RAMMap-By-Sysinternals\\RAMMap.exe -Ew')
 ```
  
@@ -244,7 +244,7 @@ Take a quick look at this example :
 
 Here in this code, I have got a problem with erasing MS EDGE temporary folders, This is the current code of the ms edge temporary folders in the default file :
 
-```
+```py
      WINTCMD.term('erase /s /f /q "%localappdata\\Microsoft\\Edge\\Profiles\\Default\\Webcache"')
 ```
  
@@ -252,7 +252,7 @@ Here in this code, I have got a problem with erasing MS EDGE temporary folders, 
 And it looks like the path where MS EDGE stores it's cache is not stored in such directory, simply replace it with the correct path then recompile the code.
 
 Here is will be the code after the fix :
-```
+```py
      # Here in this example I just used to erase the code cache data of the ms edge.
      WINTCMD.term('erase /s /f /q "%localappdata%\\Microsoft\\Edge\\User Data\\Default\\Code Cache"')
 ```
@@ -261,7 +261,7 @@ Here is will be the code after the fix :
 Please keep in mind that you will have to note the Python path limitations. (Simply when \ presents, just double it, as shown in the example above)
 
 Please also keep in mind that multi-line codes must be executed with & or && depending on the code you wish to execute, please take a quick look at this example :
-```
+```py
      WINTCMD.term('erase /s /f /q "%localappdata%\\Microsoft\\Edge\\User Data\\Default\\Code Cache"&erase /s /f /q "%windir%\\Temp"&erase /s /f /q "%userprofile%\\Desktop\\MyProgram\\Temp"')
 ```
  
