@@ -56,15 +56,17 @@ executioncode- Explaining what your feature does.\n
 ```
  
 
-\n – Don't forget to add this as this will prevent syntax errors in your Python script/code, as well as this is used to define a space in a text in Python.
+`\n` – Don't forget to add this in the line shown in the syntax and after you add your new function in the menu too, as this is used to describe a new line in Python.
 
-Don't forget to replace `'executioncode'` with the execution code of your function (e.g. 0f, 0k, 2k), Please take a look at other functions so you know how does this really work.
+Don't forget to replace `executioncode` with the execution code of your function (e.g. 0f, 0k, 2k), Please take a look at other functions so you know how does this really work.
 
 for an example :
 
  
 ```
+\n
 x2- Clean MyProgram Temporary Directory\n
+\n
 ```
  
 
