@@ -7,3 +7,4 @@
 * [What are the minimal system requirements my PC has to meet to be able to run Temp_Cleaner GUI properly?](https://github.com/InsertX2k/temp_cleaner_gui/wiki/System-Requirements) tl;dr if your PC meets the minimum system requirements for your OS it's good to go.
 * [Supported Operating Systems and Processor (CPU) architectures by this program](https://github.com/InsertX2k/temp_cleaner_gui/wiki/Operating-Systems-supported-by-Temp_Cleaner-GUI)
 * [Important Information regarding the Android smartphone cleaning feature](https://github.com/InsertX2k/temp_cleaner_gui/wiki/Information-regarding-the-Android-smartphone-cleaner)
+* [How to make a portable version of Temp_Cleaner GUI?](https://github.com/InsertX2k/temp_cleaner_gui/wiki/Make-a-portable-version-of-Temp_Cleaner-GUI) <br> [Why there isn't any portable version of Temp_Cleaner GUI?<br>Does Temp_Cleaner GUI use registry](https://github.com/InsertX2k/temp_cleaner_gui/wiki/Make-a-portable-version-of-Temp_Cleaner-GUI)
