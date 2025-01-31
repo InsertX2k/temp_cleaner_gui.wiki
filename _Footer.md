@@ -1,2 +1,1 @@
-# The Temp_Cleaner GUI Project by Insertx2k Dev <br/>
-With your help, we can replace all preparatory and paid temp cleaning software with this awesome GUI program, that is free and Open-Source, and of course doesn't collect any information about it's users.
+Temp_Cleaner GUI's official GitHub Wiki
