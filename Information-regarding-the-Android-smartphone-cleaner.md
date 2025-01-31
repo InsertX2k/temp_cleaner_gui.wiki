@@ -17,3 +17,8 @@ then running the `pm` command. <br>
 ## Some important notes regarding this feature
 **This feature may not work properly on some ROMs (firmwares) like Xiaomi's MIUI (as these ROMs usually have a second option called Secure ADB or something similar that needs to be turned on), Please, if the feature doesn't work on your device's ROM create an issue providing details such as your Phone's Android version and the ROM your phone is running at and it's model and manufacturer and the text in the output console of Temp_Cleaner GUI (without this I won't be able to debug the issue).**<br>
 **Android is getting more restrictions every new update and I can't personally keep up with the latest in Android versions as that would require constantly changing phones.**
+
+## Information regarding Windows version compatibility
+**Since this feature uses [adb (Android Debug Bridge)](https://developer.android.com/tools/adb), I am still limited by the compatibility of this tool, and in the version of this tool that is included with Temp_Cleaner GUI v7.0-testing, while testing, I have noticed that it always crashes on Windows 7 SP1 64-bit, so while I'm trying to maintain compatibility for older versions of Windows, some functions of Temp_Cleaner GUI that are dependent upon 3rd party tools (like this feature) will be still limited by their manufacturer's compatibility rules.**
+
+#### Of course, adb (Android Debug Bridge) and the Android Operating System are registered trademarks of Google, inc., they aren't owned by me nor are maintained by.
