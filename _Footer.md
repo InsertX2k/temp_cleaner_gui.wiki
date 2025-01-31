@@ -1,1 +1,1 @@
-Temp_Cleaner GUI's official GitHub Wiki
+Temp_Cleaner GUI's official GitHub Wiki - [Download Temp_Cleaner GUI](https://insertx2k.github.io/temp_cleaner_gui/downloads.html) - [Donate](https://buymeacoffee.com/insertx2kdev) - [Website](https://insertx2k.github.io/temp_cleaner_gui)
