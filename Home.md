@@ -4,3 +4,4 @@
 **Welcome to the official Temp_Cleaner GUI wiki**, this wiki should be a something like a help document that will help you get started while using **Temp_Cleaner GUI**, it covers most of its uses and functionality.
 
 **To get started, please choose a topic from the list:**
+* [What are the minimal system requirements my PC has to meet to be able to run Temp_Cleaner GUI properly?](https://github.com/InsertX2k/temp_cleaner_gui/wiki/System-Requirements) tl;dr if your PC meets the minimum system requirements for your OS it's good to go.
