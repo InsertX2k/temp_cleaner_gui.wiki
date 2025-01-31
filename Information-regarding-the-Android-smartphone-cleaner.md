@@ -21,4 +21,4 @@ then running the `pm` command. <br>
 ## Information regarding Windows version compatibility
 **Since this feature uses [adb (Android Debug Bridge)](https://developer.android.com/tools/adb), I am still limited by the compatibility of this tool, and in the version of this tool that is included with Temp_Cleaner GUI v7.0-testing, while testing, I have noticed that it always crashes on Windows 7 SP1 64-bit, so while I'm trying to maintain compatibility for older versions of Windows, some functions of Temp_Cleaner GUI that are dependent upon 3rd party tools (like this feature) will be still limited by their manufacturer's compatibility rules.**
 
-#### Of course, adb (Android Debug Bridge) and the Android Operating System are registered trademarks of Google, inc., they aren't owned by me nor are maintained by.
+#### Of course, adb (Android Debug Bridge) and the Android Operating System are products of Google, inc., and the Open Handset Alliance, they aren't owned by me nor are maintained by.
