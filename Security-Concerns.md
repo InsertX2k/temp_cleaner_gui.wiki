@@ -37,8 +37,15 @@ This is a list of currently known security flaws with TCG.
 
         * You can mitigate this risk by only adding custom cleaning commands that you are completely sure that won't create new security vulnerabilities.
 
+        * Only use commands `del /F /S /Q /A "full\path\to\folder"` if you want to delete all files in a folder <br>
+        or the command `rmdir /Q "full\path\to\folder\*"` if you want to delete all subdirectories in a folder <br>
+        or the command `rmdir /S /Q "full\path\to\folder"` if you want to delete everything in a folder in addition to the folder itself. <br>
+        **(ALWAYS keep the quotes)** <br>
+        You can run multiple commands by adding `&&` between every two commands, like this: `rmdir /S /Q "%userprofile%\Desktop\myfolder_tmp"&&del /F /S /Q "%userprofile%\Documents\someapp_tmp"`
+
+
     * Severity: `Severe`
-    * Rarity: `Rare`
+    * Rarity: `Very Common`
 
 
 ## Privacy Concerns
