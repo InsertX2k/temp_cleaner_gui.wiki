@@ -93,14 +93,6 @@ To build Temp_Cleaner GUI from source you have to install all of the following r
    (This will clone the repository into the current directory)
 
 
-* Now, it's time to test if the latest Temp_Cleaner GUI version will run or no:
+* Now, it's the time to run tests before actually starting the building process:
 
-   In this step you are going to run the Python source file of the latest version of Temp_Cleaner GUI to see if it will run fine without any errors or if it will run with errors (like missing dependencies, etc), THIS STEP IS IMPORTANT to make sure that you building doesn't fail.
-   
-   Run this command (assuming the latest source file is `temp_cleaner_gui_r8.0.py`)
-   ```bat
-   py temp_cleaner_gui_r8.0.py
-   ```
-   And test all functions to see if they all work or not.
-
-* After testing all functions and confirming that they all work properly (or as intended), now its the time to start the actual building process, You can processed to the next steps if you want.
+     This step is precisely explained in [Running test script](https://github.com/InsertX2k/temp_cleaner_gui/wiki/Running-tests-%E2%80%90-Building-Temp_Cleaner-GUI-from-source)
