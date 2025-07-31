@@ -15,3 +15,4 @@
 Here are the steps that you have to precisely follow to be able to successfully build Temp_Cleaner GUI from source and be able to have a distributable binary that can run on all PCs without the need to have Python installed.
 * [Step #1 - Preparing the building environment<br>Preparing the Development Environment](https://github.com/InsertX2k/temp_cleaner_gui/wiki/Environment-%E2%80%90-Building-Temp_Cleaner-GUI-from-source)
 * [Step #2 - Running necessary tests before starting the build process <br>Using the testing script](https://github.com/InsertX2k/temp_cleaner_gui/wiki/Running-tests-%E2%80%90-Building-Temp_Cleaner-GUI-from-source)
+* [Step #3 - Modifying and executing the build script <br>Using the build script](https://github.com/InsertX2k/temp_cleaner_gui/wiki/The-Actual-Building-Process-%E2%80%90-Building-Temp_Cleaner-GUI-from-source)
