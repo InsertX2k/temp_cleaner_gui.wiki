@@ -127,3 +127,4 @@ import[<number>/30] failed: module <module name> could not be imported due to an
 ### 3.Processed to the next steps
 
 **Now that you have successfully ensured that all tests are successfully passing, you can now start to actually build the program.**
+[Please navigate to the corresponding page (by clicking here) for the instructions to build the program](https://github.com/InsertX2k/temp_cleaner_gui/wiki/The-Actual-Building-Process-%E2%80%90-Building-Temp_Cleaner-GUI-from-source)
