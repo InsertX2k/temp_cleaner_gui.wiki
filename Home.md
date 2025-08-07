@@ -10,6 +10,7 @@
 * [Important Information regarding the Android smartphone cleaning feature](https://github.com/InsertX2k/temp_cleaner_gui/wiki/Information-regarding-the-Android-smartphone-cleaner)
 * [How to make a portable version of Temp_Cleaner GUI?](https://github.com/InsertX2k/temp_cleaner_gui/wiki/Make-a-portable-version-of-Temp_Cleaner-GUI) <br> [Why there isn't any portable version of Temp_Cleaner GUI?<br>Does Temp_Cleaner GUI use registry](https://github.com/InsertX2k/temp_cleaner_gui/wiki/Make-a-portable-version-of-Temp_Cleaner-GUI)
 * [What are the currently known security vulnerabilities<br>Security Concerns<br>What if I am running Temp_Cleaner GUI on an infected system?](https://github.com/InsertX2k/temp_cleaner_gui/wiki/Security-Concerns) <br> [What kind of data does Temp_Cleaner GUI collect about me?<br>Privacy Concerns](https://github.com/InsertX2k/temp_cleaner_gui/wiki/Security-Concerns#privacy-concerns)
+* [Using the additional cleaners feature<br>Modifying the `addsclean.ini` file](https://github.com/InsertX2k/temp_cleaner_gui/wiki/Using-the-additional-cleaners-feature)
 
 ## Building Temp_Cleaner GUI from source
 Here are the steps that you have to precisely follow to be able to successfully build Temp_Cleaner GUI from source and be able to have a distributable binary that can run on all PCs without the need to have Python installed.
